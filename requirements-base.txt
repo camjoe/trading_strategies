@@ -9,7 +9,7 @@ python-dateutil==2.9.0.post0
 python-dotenv==1.2.2
 uvicorn[standard]==0.46.0
 yfinance==1.4.1
-ib_async==2.1.0
+ib_async==3.1.0
 
 # Alternative strategy external-data providers (trading/features/).
 # Keys must be supplied via environment variables — never hardcode credentials.
